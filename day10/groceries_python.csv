@@ -1,0 +1,31 @@
+﻿TransactionID,Items
+T001,milk; bread; butter
+T002,bread; diaper; beer; eggs
+T003,milk; bread; diaper; beer
+T004,bread; butter
+T005,milk; bread; butter; eggs
+T006,diaper; beer
+T007,milk; diaper; beer; cola
+T008,bread; milk; diaper; beer
+T009,bread; butter; eggs
+T010,milk; bread; diaper
+T011,coffee; sugar; milk
+T012,coffee; sugar; bread
+T013,milk; coffee; sugar
+T014,bread; eggs; juice
+T015,milk; bread; eggs
+T016,diaper; beer; cola
+T017,milk; bread; butter; coffee
+T018,bread; diaper; beer; eggs
+T019,coffee; sugar; juice
+T020,milk; bread; diaper; beer
+T021,tea; sugar; biscuits
+T022,tea; biscuits; milk
+T023,bread; butter; milk
+T024,diaper; beer; cola; eggs
+T025,coffee; sugar; milk; bread
+T026,tea; biscuits; sugar
+T027,bread; eggs; juice
+T028,milk; bread; butter
+T029,diaper; beer; bread
+T030,coffee; sugar; biscuits
